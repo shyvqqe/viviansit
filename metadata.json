@@ -1,0 +1,6 @@
+{
+  "name": "vivian. — 3D-витрина Discord-бота",
+  "description": "Интерактивная 3D-витрина модулей Discord-бота vivian.lat: модерация, музыка, приватные голосовые комнаты, ранги и AI-диалог.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
